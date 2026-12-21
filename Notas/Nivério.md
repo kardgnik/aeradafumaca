@@ -4,7 +4,9 @@
 
 Nivério é o nome dado ao material branco e leitoso encontrado nos artefatos dos [[Kharvyr]]. Apesar da aparência translúcida, não derrete diante do fogo comum, e pode manter uma borda mais fina do que aço forjado.
 
-Os Kharvyr combinam o material com osso, couro, fibras animais e pedra escura. Com ele produzem lâminas, pontas de lança, arpões, escudos, placas de proteção e componentes capazes de aquecer abrigos sem fogo ou fumaça. Alguns objetos parecem reagir a determinados ritmos, movimentos ou à proximidade de [[Éter]], embora seus compradores raramente compreendam quais condições ativam cada propriedade.
+Os Kharvyr combinam o material com osso, couro, fibras animais e pedra escura. Com ele produzem lâminas, pontas de lança, arpões, escudos, placas de proteção e componentes capazes de aquecer abrigos sem fogo ou fumaça. Alguns objetos parecem reagir a determinados ritmos e movimentos, embora seus compradores raramente compreendam quais condições ativam cada propriedade.
+
+Uma característica distingue o Nivério dos demais materiais conhecidos: ele possui maior facilidade para reagir tanto com o [[Éter]] quanto com seres vivos. Essa reação nem sempre é previsível. Mesmo quando um fragmento responde à proximidade ou ao contato, pode não ser possível determinar o estímulo exato nem o motivo.
 
 ![[Escudo de Nivério sob o sol negro.png]]
 
